@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dawloom",
+  "version": "1.0.1",
+  "description": "Free hosted MCP server, no sign-in: convert documents to Markdown, read image metadata, check MCP servers, AI crawler access, app security, and email setup, and look up AI model prices.",
+  "author": { "name": "Dawloom", "email": "support@dawloom.com", "url": "https://dawloom.com" },
+  "homepage": "https://dawloom.com/developers/",
+  "repository": "https://github.com/dawloom/mcp",
+  "keywords": ["mcp", "markdown", "document-conversion", "seo", "security", "email"]
+}

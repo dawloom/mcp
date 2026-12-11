@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dawloom": {
+      "type": "http",
+      "url": "https://dawloom.com/mcp"
+    }
+  }
+}
