@@ -3,8 +3,12 @@
   "name": "com.dawloom/mcp",
   "title": "Dawloom",
   "description": "Free tools: convert documents to Markdown, check MCP servers, AI crawlers, email setup, and more.",
+  "repository": {
+    "url": "https://github.com/dawloom/mcp",
+    "source": "github"
+  },
   "websiteUrl": "https://dawloom.com/developers/",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
