@@ -7,6 +7,10 @@ A free, hosted MCP server with no sign-in. It gives AI assistants eight tools fo
 - **Registry name:** `com.dawloom/mcp` in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.dawloom/mcp)
 - **Docs:** https://dawloom.com/developers/
 
+[![Dawloom MCP connector](https://glama.ai/mcp/connectors/com.dawloom/dawloom/badges/score.svg)](https://glama.ai/mcp/connectors/com.dawloom/dawloom)
+
+On [Glama](https://glama.ai/mcp/connectors/com.dawloom/dawloom), you can browse the tools, see the quality score, and test the server online before you add it to your client.
+
 This repository holds the listing and the setup instructions. The server runs on dawloom.com. Its source code is not in this repository.
 
 ## Tools
